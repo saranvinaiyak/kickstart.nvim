@@ -10,6 +10,7 @@ like this README are ignored. Plugins are installed with `vim.pack.add`.
 |---|---|---|
 | `devicons.lua` | [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons) | File-type icons (neo-tree, telescope, barbar) |
 | `init.lua` | [wr9dg17/essential-term.nvim](https://github.com/wr9dg17/essential-term.nvim) (+ nui.nvim) | Multi-session terminal |
+| `dashboard.lua` | [nvimdev/dashboard-nvim](https://github.com/nvimdev/dashboard-nvim) | Startup screen (hyper theme) |
 | `barbar.lua` | [romgrk/barbar.nvim](https://github.com/romgrk/barbar.nvim) (pinned `^1.0.0`) | Tabline with reorderable, clickable buffer tabs |
 
 ## Keymaps
@@ -37,6 +38,21 @@ like this README are ignored. Plugins are installed with `vim.pack.add`.
 Commands without a key: `:BufferGotoPinned`, `:BufferGotoUnpinned`, `:BufferWipeout`,
 `:BufferRestore`, `:BufferCloseAllButCurrent`, `:BufferCloseAllButPinned`,
 `:BufferCloseAllButCurrentOrPinned`, `:BufferCloseBuffersLeft`, `:BufferCloseBuffersRight`.
+
+### dashboard-nvim (`dashboard.lua`)
+
+Shows when nvim starts with no file. Shortcuts are buffer-local to the dashboard;
+recent projects/files get auto-assigned letters. `j`/`k` move between entries.
+
+| Key | Action |
+|---|---|
+| `n` | New file |
+| `f` | Find file (Telescope) |
+| `w` | Grep text (Telescope) |
+| `c` | Open config |
+| `u` | Update plugins |
+| `q` | Quit |
+| `<leader>ba` | Reopen the dashboard (`:Dashboard`) |
 
 ### essential-term.nvim (`init.lua`)
 
