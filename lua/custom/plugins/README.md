@@ -52,7 +52,11 @@ recent projects/files get auto-assigned letters. `j`/`k` move between entries.
 | `c` | Open config |
 | `u` | Update plugins |
 | `q` | Quit |
+| `<CR>` | Open the entry under the cursor (project or recent file) |
 | `<leader>ba` | Reopen the dashboard (`:Dashboard`) |
+
+The header ("Hi Saran") is set in `dashboard.lua`. Lines are padded to equal width so the
+art stays aligned, and the `dashboard` filetype is excluded from indent-blankline.
 
 ### essential-term.nvim (`init.lua`)
 
