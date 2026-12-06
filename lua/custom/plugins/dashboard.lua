@@ -21,12 +21,14 @@ require('dashboard').setup {
     header = pad_lines(vim.split(
       [[
 
- _    _ _    _____
-| |  | (_)  / ____|
-| |__| |_  | (___   __ _ _ __ __ _ _ __
-|  __  | |   \___ \ / _` | '__/ _` | '_ \
-| |  | | |   ____) | (_| | | | (_| | | | |
-|_|  |_|_|  |_____/ \__,_|_|  \__,_|_| |_|
+██╗  ██╗ ██╗   ███████╗  █████╗  ██████╗   █████╗  ███╗   ██╗
+██║  ██║ ██║   ██╔════╝ ██╔══██╗ ██╔══██╗ ██╔══██╗ ████╗  ██║
+███████║ ██║   ███████╗ ███████║ ██████╔╝ ███████║ ██╔██╗ ██║
+██╔══██║ ██║   ╚════██║ ██╔══██║ ██╔══██╗ ██╔══██║ ██║╚██╗██║
+██║  ██║ ██║   ███████║ ██║  ██║ ██║  ██║ ██║  ██║ ██║ ╚████║
+╚═╝  ╚═╝ ╚═╝   ╚══════╝ ╚═╝  ╚═╝ ╚═╝  ╚═╝ ╚═╝  ╚═╝ ╚═╝  ╚═══╝
+
+                     ✦  welcome back  ✦
 
 ]],
       '\n'
@@ -43,5 +45,10 @@ require('dashboard').setup {
     packages = { enable = false },
   },
 }
+
+-- Header colour: bold violet. Re-applied on :colorscheme, which would otherwise reset it.
+local function header_hl() vim.api.nvim_set_hl(0, 'DashboardHeader', { fg = '#bb9af7', bold = true }) end
+header_hl()
+vim.api.nvim_create_autocmd('ColorScheme', { callback = header_hl })
 
 vim.keymap.set('n', '<leader>ba', '<Cmd>Dashboard<CR>', { silent = true, desc = '[B]uffer [a] dashboard' })
