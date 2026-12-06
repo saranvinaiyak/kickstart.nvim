@@ -139,6 +139,20 @@ examples of adding popularly requested plugins.
 
 [The Only Video You Need to Get Started with Neovim](https://youtu.be/m8C0Cq9Uv9o)
 
+### Terminal Keymaps
+
+Configured in `lua/custom/plugins/init.lua` using [essential-term.nvim](https://github.com/wr9dg17/essential-term.nvim).
+
+| Key | Mode | Action |
+|---|---|---|
+| `<C-\>` | n, t | Toggle terminal |
+| `<leader>tt` | n | Toggle terminal |
+| `<leader>tn` | n | New session |
+| `<leader>tx` | n | Close session |
+| `<leader>tr` | n | Rename session |
+| `<C-h>` / `<C-l>` | t | Previous / next session |
+| `<leader>t1`–`<leader>t3` | n | Jump to session 1–3 |
+
 ### FAQ
 
 * What should I do if I already have a pre-existing Neovim configuration?
