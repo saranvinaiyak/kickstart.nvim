@@ -3,7 +3,7 @@
 vim.g.barbar_auto_setup = false -- we call setup() explicitly below
 
 vim.pack.add {
-  { src = 'https://github.com/romgrk/barbar.nvim', version = vim.version.range '^1.0.0' },
+  { src = 'https://github.com/romgrk/barbar.nvim', version = 'master' },
 }
 
 require('barbar').setup {
